@@ -1,7 +1,6 @@
 # Custom Nautilus Icons
 
 A set of custom icons designed for Gnome Files (aka Nautilus).
-
 (will be updating regularly, also check line 20)
 
 ## Preview
