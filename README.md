@@ -6,7 +6,7 @@ A set of custom icons designed for Gnome Files (aka Nautilus).
 
 ## Preview
 
-![Preview](readmepreview/preview.png)
+![Preview](readmepreview/preview2.png)
 
 ## Installation
 
