@@ -8,7 +8,7 @@ A set of custom icons designed for Gnome Files (aka Nautilus).
 
 ![Preview](readmepreview/preview2.png)
 
-## Installation
+## Installation and Usage
 
 1. Clone the repository or download the icons folder:
    ```bash
